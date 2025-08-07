@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--<title>Document</title>
+    დოკუმენტის სახელი ბეჭდვისას გამოდის და ამიტომ გავაუქმე-->
+</head>
+<body>
+    <!-- <table width="100%">
+
+        <caption>My Homework Page</caption>
+        როგორ გავაკეთო რომ თან არ ჩანდეს მომხმარებლთან ეს წარწერა და თან reader-მა წაიკითხოს?
+        <thead></thead>
+        <tbody>
+            <tr>
+                <td> <h6> 01/08/2025, 01:34 </h6> </td>
+                <td align="center"> <h6>Student Homework Sample </h6> </td>
+                როგორ გავაცენტრო ეს ზედა ^^^^ ხაზი? მაინც არაა ცენტრში
+            </tr>
+        </tbody>
+    </table> -->
+    <h1>My Homework Page</h1>
+    <p>
+        <a href="#schedule">Schedule</a>
+        |
+        <a href="#image">Gallery</a>
+        |
+        <a href="#contact">Contact</a>
+    </p>
+    <h2 id="myhobby">My Favourite Hobby</h2>
+    <p> I love traveling and exploring new places. Below is one of my favourite pictures from my
+        last trip:
+    </p>
+    <img src="" alt="Beautiful landscape scenery" id="image">
+    <h2 id="schedule">My Weekly Class Schedule</h2>
+    <table border="1" cellspacing="0" width="50%">
+        <!--<caption>My Weekly Class Schedule</caption>-->
+        <thead>
+            <tr align="center">
+                <th>Day</th>
+                <th>8:00 - 10:00</th>
+                <th>10:00 - 12:00</th>
+                <th>1:00 - 3:00</th>
+                <th>3:00 - 5:00</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td colspan="2">Project Work</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>English</td>
+                <td>History</td>
+                <td>Sports</td>
+                <td>Free Study</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Computer Lab</td>
+                <td>Math</td>
+                <td>Art</td>
+                <td>Science</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>English</td>
+                <td>Science</td>
+                <td colspan="2">Field Trip</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>Math</td>
+                <td>Computer Lab</td>
+                <td>Music</td>
+                <td>Sports</td>
+            </tr>
+
+        </tbody>
+    </table>
+    <h2 id="contact">Contact Me</h2>
+    <form action="https://www.example.com">
+        <label for="inputname">Your Name:</label>
+        <br>
+        <input type="text" id="inputname">
+        <br>
+        <br>
+        <label for="inputmail">Email:</label>
+        <br>
+        <input type="email" id="inputmail">
+        <br>
+        <br>
+        <label for="inputtext">Message:</label>
+        <br>
+        <textarea name="inputtext" id="inputtext" rows="4" cols="50"></textarea>
+        <br>
+        <br>
+        <label>Favourite Subject:</label>
+        <br>
+        <input type="radio" id="favmath" name="favsubject" value="math">
+        <label for="favmath">Math</label>
+        <input type="radio" id="favscience" name="favsubject" value="science">
+        <label for="favscience">Science</label>
+        <input type="radio" id="favenglish" name="favsubject" value="english">
+        <label for="favenglish">English</label>
+        <br>
+        <br>
+        <label for="favcolor">Pick a color you like:</label>
+        <!--<select name="favcolor" id="favcolor">
+            <option value="#ffffff">
+                <input type="color" name="favcolor" id="favcolor" value="#ffffff">
+            </option>
+            <option value="#000000">
+                <input type="color" name="favcolor" id="favcolor" value="#000000">
+            </option>
+        </select>-->
+
+        <!--აქ value სწორად წერია თუ რასაც მომხმარებელი აარჩევს ის უნდა გააგზავნოს სერვერზე? ეგ 
+        როგორ მივუთითო?-->
+        <input type="color" name="favcolor" id="favcolor" value="#ffffff">
+
+        <!--<select name="favcolor" id="favcolor">
+            <option style="color:white" value="white">white</option>
+            <option style="color: crimson" value="red">red</option>
+            <option style="color: blue;" value="blue">blue</option>
+        </select>-->
+        
+        <br>
+        <br>
+        <input type="button" value="Send Message">
+    </form>
+    <h2>Quick Links</h2>
+    <ul>
+        <li> <a href="#myhobby">See My Hobby</a> </li>
+        <li> <a href="#schedule">View My Schedule</a> </li>
+        <li> <a href="#contact">Contact Me</a> </li>
+    </ul>
+    <!--
+    <table width="100%">
+        <thead></thead>
+        <tbody>
+            <tr>
+                <td> <h6> file:///Users/georgebibiluri/WTM/Lecture 3/homeworks/index.html </h6> </td>
+                <td></td>
+                <td align="right"> <h6>1/2</h6> </td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <br pagebreak="always">
+
+    <table width="100%">
+        <thead></thead>
+        <tbody>
+            <tr>
+                <td> <h6> 01/08/2025, 01:34 </h6> </td>
+                <td align="center"> <h6>Student Homework Sample </h6> </td>
+            </tr>
+        </tbody>
+    </table>-->
+    <p> © 2025 My Homework Page. All rights reserved. </p>
+    </body>
+</html>
